@@ -1,0 +1,40 @@
+.nav {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  gap: 10px;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: white;
+}
+
+.logo span {
+  color: var(--primary-color);
+}
+
+.link {
+  text-decoration: none;
+  color: #dbc3c7;
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.link:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--primary-color);
+  transition: var(--transition);
+}
+
+.active {
+  background-color: var(--primary-color);
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(76, 175, 80, 0.3);
+  border-radius: var(--border-radius);
+  padding: 10px;
+}

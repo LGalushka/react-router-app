@@ -1,0 +1,38 @@
+/* Импорт шрифта из Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap");
+
+:root {
+  /*Шрифт*/
+  --main-font: "Inter", sans-serif;
+
+  /* Основные цвета */
+  --primary-color: #4caf50;
+  --primary-light-color: #2ecc71;
+  --primary-hover: #45a049;
+  --bg-color: #f4f7f6;
+  --sidebar-color: #2c3e50;
+  --danger-color: #e73c3c;
+  --danger-hover: #dc2626;
+
+  --success-color: #10b981;
+  --success-hover: #059669;
+
+  /* Текст */
+  --text-main: #333333;
+  --text-muted: #bdc3c7;
+  --text-light: #ffffff;
+
+  /* Разное */
+  --border-radius: 8px;
+  --shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  --transition: acc 0.3s ease;
+  --transition-l: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+body {
+  margin: 0;
+  font-family: var(--main-font);
+  --webkit-font-smoothing: antialiased;
+  color: var(--text-main);
+  background-color: var(--bg-color);
+}

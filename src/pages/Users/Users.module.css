@@ -1,0 +1,94 @@
+.container {
+  max-width: 800px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: var(--text-main);
+  font-size: 1.8rem;
+  text-decoration: underline;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.userRow {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: #fff;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+
+.userRow:hover {
+  transform: translateX(5px);
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  background-color: var(--primary-color);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin-right: 20px;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-right: auto;
+}
+
+.name {
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.role {
+  font-size: 0.85rem;
+  color: var(--text-main);
+}
+
+.statusBlock {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 0.85rem;
+  text-transform: capitalize;
+}
+
+/*Индикаторы точки*/
+.dotOnline,
+.dotOffline {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.dotOnline {
+  background-color: var(--primary-light-color);
+}
+.dotOffline {
+  background-color: var(--danger-color);
+}
+
+.userLink {
+  text-decoration: none;
+  color: inherit;
+}
+
+.userLink:hover .name {
+  color: var(--primary-color);
+}

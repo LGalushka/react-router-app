@@ -1,0 +1,51 @@
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: var(--border-radius);
+  font-family: var(--main-font);
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+/*Основной стиль*/
+.primary {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.primary:hover {
+  background-color: var(--primary-hover);
+  transform: scale(1.05);
+}
+
+/*Стиль для удаления (красный)*/
+.danger {
+  background-color: var(--danger-color);
+  color: white;
+}
+
+.danger:hover {
+  background-color: var(--danger-hover);
+}
+
+/**/
+.success {
+  background-color: var(--success-color);
+  color: white;
+}
+
+.success:hover {
+  background-color: var(--success-hover);
+}
+
+.ghost {
+  background-color: var(--sidebar-color);
+  color: white;
+}
+
+.ghost:hover {
+  background-color: var(--sidebar-color);
+  opacity: 0.8;
+  transform: scale(1.05);
+}
